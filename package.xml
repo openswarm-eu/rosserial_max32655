@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package>
+  <name>rosserial_max32655</name>
+  <version>0.1.0</version>
+  <description>
+    rosserial for the MAX32655 platform.
+  </description>
+  <author>Luiz Sampaio</author>
+  <author>Qian Kai Lim</author>
+  <maintainer email="luiz.sampaio@analog.com">Luiz Sampaio</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <build_depend>message_generation</build_depend>
+
+  <run_depend>message_runtime</run_depend>
+  <run_depend>rospy</run_depend>
+  <run_depend>rosserial_client</run_depend>
+  <run_depend>rosserial_msgs</run_depend>
+  <run_depend>rosserial_python</run_depend>
+</package>
